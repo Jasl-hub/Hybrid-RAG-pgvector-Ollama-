@@ -1,0 +1,21 @@
+app:
+  name: "Docling RAG API"
+  version: "1.0.0"
+
+database:
+  url: "postgresql+asyncpg://rag_user:rag_password@localhost:5432/rag_db"
+
+vector_search:
+  dimensions: 1024
+  chunk_size: 400
+  chunk_overlap: 80
+
+embedding:
+  # model: "zmixedbread-ai/mxbai-embed-large-v1"
+  model: "mixedbread-ai"
+
+llm:
+  model: "gemma:2b"
+
+
+

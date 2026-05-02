@@ -1,0 +1,9 @@
+venv/
+pycache/
+docs/
+.env
+models/
+docker/
+init.py
+readme.txt
+

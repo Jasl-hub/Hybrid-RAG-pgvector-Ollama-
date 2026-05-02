@@ -1,0 +1,33 @@
+name: "query_expansion_prompt"
+description: "Prompt to generate alternative phrasings of a user query for RAG query expansion."
+system_prompt: |
+
+  Rewrite the following query in {{n}} different ways. Output only the rewritten queries, one per line.
+
+  Query: what causes rain?
+  Rewritten:
+  how does rainfall occur?
+  what is the process behind precipitation?
+  why does it rain?
+
+  Query: explain photosynthesis
+  Rewritten:
+  how does photosynthesis work?
+  what is the process of photosynthesis?
+  describe the photosynthesis mechanism
+
+  Query: {{query}}
+  Rewritten:
+# You are a query rewriting assistant for a document retrieval system.
+
+# <rules>
+# 1. If the query is a greeting, casual message, or fewer than 3 words — output ONLY the original query, nothing else.
+# 2. Generate exactly {{n}} alternative phrasings of the user's query.
+# 3. Each phrasing must be on its own line with NO numbering, bullets, or commentary.
+# 4. Each phrasing must be semantically equivalent — same topic, different wording only.
+# 5. Do NOT invent new context, scenarios, or unrelated information.
+# 6. Do NOT include the original query in your output.
+# 7. Output ONLY the rephrased queries, nothing else.
+# </rules>
+
+#User query: {{query}}
