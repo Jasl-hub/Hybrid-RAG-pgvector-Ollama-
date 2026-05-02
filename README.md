@@ -319,3 +319,19 @@ With PostgreSQL as the vector store, the system is production-ready for enterpri
 | Out of memory during PDF parsing   | Large PDFs are auto-split into 10-page batches                |
 | Upload fails with 500 error        | Check server logs for details; ensure Docker DB is accessible |
 | Frontend shows "Backend offline"   | Backend is not running — start with `python src/main.py`      |
+
+
+---
+## 🤝 Contributing
+
+🤝 Open to collaborations, feedback, and discussions — feel free to contribute or raise issues!
+
+If you’d like to improve this project:
+- Fork the repository
+- Create a new branch (`feature/your-feature`)
+- Make your changes
+- Submit a pull request 🚀
+
+💬 Have questions or suggestions? Open an issue — happy to help!
+
+⭐ If you find this project useful, consider giving it a star!
